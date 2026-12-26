@@ -342,15 +342,16 @@
 Kit.music({
 title:'The Seat Sags', by:'Bean', kind:'a song',
 about:'Sinking into an old cinema seat, then the film starting and your heart picking up, and a question left hanging.',
-notes:'Low and slow like the sag, a quick bright middle, and it stops on a question.',
-bpm:78, key:'A', scale:'aeolian', swing:0.12, steps:16, lofi:true,
+notes:'Low and slow like the sag, a quick bright middle with a whistle hook, a held breath before the bridge, and it stops on a question.',
+bpm:84, key:'A', scale:'aeolian', swing:0.14, steps:16, lofi:true,
 cover:{drawing:12},
 parts:{
  drums:{inst:'drums',vol:0.7},
  bass:{inst:'upright'},
  pad:{inst:'pad',chords:true,octave:3,vol:0.5,pan:-0.3,verb:0.5},
- keys:{inst:'epiano',octave:5,vol:0.6,pan:0.25,delay:0.25,human:0.4},
- lead:{inst:'flute',octave:4,vol:0.8,verb:0.4}
+ keys:{inst:'epiano',octave:5,vol:0.55,pan:0.25,delay:0.25,human:0.4},
+ lead:{inst:'flute',octave:4,vol:0.8,verb:0.4},
+ whistle:{inst:'whistle',octave:5,vol:0.85,pan:-0.1,verb:0.3,human:0.3}
 },
 sections:{
  sag:{
@@ -360,10 +361,23 @@ sections:{
  },
  run:{
   drums:['k...s...k.k.s...','h.h.h.h.h.h.h.hh'],
-  bass:'1, . 1, . 1, . 5, . 6, . 6, . 4, . 5, . 1, . 1, . 1, . 5, . 4, . 4, . 5, . 5, .',
+  bass:'1, 3, 5, 3, 6, 1 6, 5, 4, 6, 1 6, 4, 5, 7, 2 7, 1, 3, 5, 3, 6, 1 6, 5, 4, 2 4, 5, 7, 5, 5, 3,',
   pad:'1 - - - 6 - - - 4 - - - 5 - - - 1 - - - 6 - - - 4 - - - 5 - - -',
   keys:'1 3 5 3 1\' 5 3 5 6 1\' 3\' 1\' 4 6 1\' 6 1 3 5 3 1\' 5 3 5 6 1\' 3\' 1\' 5 7 2\' 7',
   lead:'. . 3 . 5 . 6 . 1\' - 7 - 6 - 5 - . . 3 . 5 . 6 . 1\' - 2\' - 3\' - - -'
+ },
+ hook:{
+  drums:['k...s...k.k.s...','h.h.h.h.h.h.h.hh'],
+  bass:'1, 3, 5, 3, 6, 1 6, 5, 4, 6, 1 6, 4, 5, 7, 2 7, 1, 3, 5, 3, 6, 1 6, 5, 4, 2 4, 5, 7, 5, 5, 3,',
+  pad:'1 - - - 6 - - - 4 - - - 5 - - - 1 - - - 6 - - - 4 - - - 5 - - -',
+  keys:'1 3 5 3 1\' 5 3 5 6 1\' 3\' 1\' 4 6 1\' 6 1 3 5 3 1\' 5 3 5 6 1\' 3\' 1\' 5 7 2\' 7',
+  whistle:'3 . 5 6 1\' - 7 5 . . 3 . 5 6 1\' - 2\' 1\' 7 - 6 5 - - - 3 . 5 6 1\' - 6 5 - - 3 - . .'
+ },
+ breath:{
+  drums:['..............r.'],
+  bass:'5, - - - - - - - - - - - - - - -',
+  pad:'5 - - - - - - - - - - - - - - -',
+  repeat:false
  },
  bridge:{
   drums:['k.......k.......','..r...r...r...r.'],
@@ -379,6 +393,6 @@ sections:{
   repeat:true
  }
 },
-song:['sag','run','run','bridge','run','ask']
+song:['sag','run','hook','breath','bridge','hook','run','ask']
 })
 </script></body></html>
